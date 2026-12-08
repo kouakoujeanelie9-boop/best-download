@@ -1,2 +1,5 @@
+groq
+streamlit
+pypdf
 requests
-tqdm
+gTTS
